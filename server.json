@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qingcha1/dingyuejia-mcp",
+  "title": "Dingyuejia AI Subscription Pricing",
+  "description": "Read-only AI subscription price comparison: plans, merchant quotes, price history, vendor risk levels, with dingyuejia.com page links.",
+  "websiteUrl": "https://dingyuejia.com/mcp/prices",
+  "repository": {
+    "url": "https://github.com/qingcha1/dingyuejia-mcp",
+    "source": "github"
+  },
+  "version": "1.1.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dingyuejia.com/api/mcp"
+    }
+  ]
+}
