@@ -4,6 +4,11 @@ A free, read-only remote MCP server for comparing AI subscription prices (ChatGP
 
 ![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-2ea44f) ![License](https://img.shields.io/badge/license-MIT-blue) ![Auth](https://img.shields.io/badge/auth-none-lightgrey) ![Read-only](https://img.shields.io/badge/access-read--only-lightgrey)
 
+[
+MCPMAILS.COM
+Listed on MCPMails
+](https://mcpmails.com/directory/dingyuejia)
+
 **Remote URL:** `https://dingyuejia.com/api/mcp` (Streamable HTTP, no API key)
 
 中文简介：订阅家（dingyuejia.com）是 AI 订阅套餐比价站。这个 MCP 让 AI 助手查询已收录套餐、商家报价、库存、更新时间、商家风险等级和价格历史，并返回订阅家上的套餐页、商家页链接。只读，无需密钥，按 IP 限流。说明页：<https://dingyuejia.com/mcp/prices>
