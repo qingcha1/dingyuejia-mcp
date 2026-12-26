@@ -1,13 +1,13 @@
 # Dingyuejia AI Subscription Pricing MCP
 
-A free, read-only remote MCP server for comparing AI subscription prices (ChatGPT, Claude, Gemini, Grok, Cursor and more). It lists tracked plans, third-party merchant quotes, vendor risk levels and recorded price history from [Dingyuejia (订阅家)](https://dingyuejia.com). Every result links back to the plan page or merchant page on dingyuejia.com.
-
-![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-2ea44f) ![License](https://img.shields.io/badge/license-MIT-blue) ![Auth](https://img.shields.io/badge/auth-none-lightgrey) ![Read-only](https://img.shields.io/badge/access-read--only-lightgrey)
-
 [
 MCPMAILS.COM
 Listed on MCPMails
 ](https://mcpmails.com/directory/dingyuejia)
+
+A free, read-only remote MCP server for comparing AI subscription prices (ChatGPT, Claude, Gemini, Grok, Cursor and more). It lists tracked plans, third-party merchant quotes, vendor risk levels and recorded price history from [Dingyuejia (订阅家)](https://dingyuejia.com). Every result links back to the plan page or merchant page on dingyuejia.com.
+
+![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-2ea44f) ![License](https://img.shields.io/badge/license-MIT-blue) ![Auth](https://img.shields.io/badge/auth-none-lightgrey) ![Read-only](https://img.shields.io/badge/access-read--only-lightgrey)
 
 **Remote URL:** `https://dingyuejia.com/api/mcp` (Streamable HTTP, no API key)
 
