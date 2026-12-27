@@ -1,9 +1,6 @@
 # Dingyuejia AI Subscription Pricing MCP
 
-[
-MCPMAILS.COM
-Listed on MCPMails
-](https://mcpmails.com/directory/dingyuejia)
+[![Listed on MCPMails](https://mcpmails.com/directory/badge/dingyuejia.svg)](https://mcpmails.com/directory/dingyuejia)
 
 A free, read-only remote MCP server for comparing AI subscription prices (ChatGPT, Claude, Gemini, Grok, Cursor and more). It lists tracked plans, third-party merchant quotes, vendor risk levels and recorded price history from [Dingyuejia (订阅家)](https://dingyuejia.com). Every result links back to the plan page or merchant page on dingyuejia.com.
 
